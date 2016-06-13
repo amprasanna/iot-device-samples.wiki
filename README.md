@@ -52,27 +52,27 @@ Follow the steps [in this recipe](https://developer.ibm.com/recipes/tutorials/ho
 **Device Credentials**
 
 
-Organization-ID = [Your Organization ID]
+     * Organization-ID = [Your Organization ID]
 
-Device-Type = [Your Device Type]
+     * Device-Type = [Your Device Type]
 
-Device-ID = [Your Device ID]
+     * Device-ID = [Your Device ID]
 
-Authentication-Method = token
+     * Authentication-Method = token
 
-Authentication-Token = [Your Device Token]
+     * Authentication-Token = [Your Device Token]
 
 **Application API-Key**
 
-* id = [Unique Application ID]
+     * id = [Unique Application ID]
 
-* Organization-ID = [Your Organization ID]
+     * Organization-ID = [Your Organization ID]
 
-* Authentication-Method = [apikey]
+     * Authentication-Method = [apikey]
 
-* API-Key = [API-Key]
+     * API-Key = [API-Key]
 
-* Authentication-Token = [Authentication-Token]
+     * Authentication-Token = [Authentication-Token]
 
 We would need these details to connect the device to IBM Watson IoT Platform.
 
